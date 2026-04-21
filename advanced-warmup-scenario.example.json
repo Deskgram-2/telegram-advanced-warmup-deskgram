@@ -1,0 +1,9 @@
+{
+  "mode": "ai_adaptive",
+  "activity_level": "medium",
+  "aggressiveness": 40,
+  "targets": [
+    "+10000000031",
+    "+10000000032"
+  ]
+}
